@@ -2,12 +2,14 @@
 
 <!-- <a href="https://www.linkedin.com/in/alifur-rahman-l/"><img src="https://github.com/alifur-rahman/alifur-rahman/blob/main/img/cover2.jpg" align="right" height="300"></a> -->
 <a href="https://app.daily.dev/alifurrahman"><img src="https://api.daily.dev/devcards/v2/jAHMR0lIqZNWknf8YWdcp.png?type=wide&r=jim" align="right" width="510" alt="Alifur Rahman's Dev Card"/></a>
-I'm Alifur Rahman, a full-stack developer with a strong focus on building the reliable backend foundations that power great applications. My expertise spans from designing secure, scalable server-side architectures to crafting intuitive user interfaces, ensuring the entire system works cohesively. I thrive on solving complex, end-to-end problems through thoughtful system design, clean code, and a principles-first approach. This space reflects my continuous journey in building robust, full-spectrum solutions and exploring the craft of lasting software.
+I'm Alifur Rahman, a passionate Software Engineer with a strong focus on building scalable, reliable, and meaningful software solutions. My expertise spans backend engineering, full-stack development, system architecture, API design, and database management. I enjoy turning complex ideas into practical solutions through thoughtful engineering, clean code, and well-structured systems. Driven by curiosity and continuous learning, I believe in building software that goes beyond functionality to deliver lasting value, performance, and real-world impact.
+
+Always exploring, learning, and building what's next.
 <br><br>
 
 <!-- <a href="https://app.daily.dev/alifurrahman"><img src="https://api.daily.dev/devcards/v2/jAHMR0lIqZNWknf8YWdcp.png?type=default&r=jim" align="right" width="320" alt="Alifur Rahman's Dev Card"/></a> -->
 
-<!-- [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=alifur-rahman&theme=dark&hide_border=true&border_radius=5&card_height=150)](https://git.io/streak-stats) -->
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=alifur-rahman&theme=dark&hide_border=true&border_radius=5&card_height=150)](https://git.io/streak-stats) 
 
 <!--RECENT_ACTIVITY:last_update-->
 
@@ -22,7 +24,7 @@ I'm Alifur Rahman, a full-stack developer with a strong focus on building the re
 
 ### Front End
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> <img  src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"> <img  src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"> <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=Tailwind-CSS&logoColor=white"> <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jQuery&logoColor=white"> <br> <img  src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"> <img  src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"> <img alt="Vue Badge" src="https://img.shields.io/badge/Vue-20232A?style=for-the-badge&logo=Vue.js&logoColor=61DAFB"> 
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"> <img  src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"> <img  src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white"> <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=Tailwind-CSS&logoColor=white"> <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jQuery&logoColor=white"> <br> <img  src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"> <img  src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"> <img alt="Vue Badge" src="https://img.shields.io/badge/Vue-20232A?style=for-the-badge&logo=Vue.js&logoColor=61DAFB"> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
 
 <h3 align="right">Deployment Platforms</h3>
 <p align="right">
@@ -34,7 +36,20 @@ I'm Alifur Rahman, a full-stack developer with a strong focus on building the re
 ### Back End
 
 <img src="https://img.shields.io/badge/PHP-686ca3?style=for-the-badge&logo=php&logoColor=white"> <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=Laravel&logoColor=white"> <img src="https://img.shields.io/badge/CodeIgniter-EE4323?style=for-the-badge&logo=CodeIgniter&logoColor=white"> <img src="https://img.shields.io/badge/Slim_Framework-888888?style=for-the-badge"> <br>
-<img src="https://img.shields.io/badge/Firebase-F5820B?style=for-the-badge&logo=firebase&logoColor=FFCB2B"> <img src="https://img.shields.io/badge/OAuth-2CA5E0?style=for-the-badge&logo=OAuth&logoColor=white"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white"> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=MongoDB&logoColor=white">
+<img src="https://img.shields.io/badge/Firebase-F5820B?style=for-the-badge&logo=firebase&logoColor=FFCB2B"> <img src="https://img.shields.io/badge/OAuth-2CA5E0?style=for-the-badge&logo=OAuth&logoColor=white"> <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white"> <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=MongoDB&logoColor=white"> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /> <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
+
+
+<h3 align="right">Tools & DevOps</h3>
+<p align="right">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white">
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
+</p>
+
+
 
 # Education
 
@@ -65,16 +80,26 @@ I'm Alifur Rahman, a full-stack developer with a strong focus on building the re
   </tr>
  </table>
 
-# Experience
+## 💼 Experience
 
-- [KodeX Srl (Remote)](#) - <b>Full Stack Developer</b> - <b>Apr 2024 – Present</b>
-- [IT Corner Limited](https://itcorneronline.com/) - <b>Jr. Software Developer</b> - <b>Feb 2023 – Mar 2024</b>
-- [AMINIT LIMITED ](http://aminitltd.com/) - <b>Web Developer</b> - <b>May 2022 – Jan 2023</b>
-- [Mimosa IT](https://mimosait.com/) - <b>Web Developer with WordPress </b> - <b>Mar 2021 – Apr 2022</b>
+- **[ERP COM BD LIMITED](https://erp.com.bd/)** — Software Engineer | System Analyst
+  <sub>Jun 2026 – Present</sub>
 
-- [Coder IT Solution (Intern) ](https://coderitsolution.com/)
+- **[KodeX Srl](#)** — Full Stack Developer (Remote)
+  <sub>Apr 2024 – May 2026</sub>
 
-  - <b>Full Stack Development Intern</b> - <b>2020 </b>
+- **[IT Corner Limited](https://itcorneronline.com/)** — Jr. Software Developer
+  <sub>Feb 2023 – Mar 2024</sub>
+
+- **[Amin IT Limited](http://aminitltd.com/)** — Web Developer
+  <sub>May 2022 – Jan 2023</sub>
+
+- **[Mimosa IT](https://mimosait.com/)** — Web Developer (WordPress)
+  <sub>Mar 2021 – Apr 2022</sub>
+
+- **[Coder IT Solution](https://coderitsolution.com/)** — Full Stack Development Intern
+  <sub>2020</sub>
+
 
 #  Passive Responsibility
 
@@ -88,13 +113,14 @@ I'm Alifur Rahman, a full-stack developer with a strong focus on building the re
 - <strong>Full professional proficiency:</strong> English, Bangla
 - <strong>Native or bilingual proficiency:</strong> Hindi, Urdu
 
-# Quick Links
+## 🔗 Quick Links
 
 <a href="https://www.linkedin.com/in/alifur-rahman-l/"><img height="30" src="https://github.com/alifur-rahman/alifur-rahman/blob/main/img/social/LinkedIN.svg"></a>&nbsp;&nbsp;
-<a href="https://wa.me/8801733061986?text=Hello!"><img height="30" src="https://github.com/alifur-rahman/alifur-rahman/blob/main/img/social/WhatsApp.svg"></a>&nbsp;&nbsp;
-<a href="mailto://alifurrahman1999@gmail.com"><img height="30" src="https://github.com/alifur-rahman/alifur-rahman/blob/main/img/social/Gmail.svg"></a>&nbsp;&nbsp;
+<a href="https://wa.me/8801733061986?text=Hello"><img height="30" src="https://github.com/alifur-rahman/alifur-rahman/blob/main/img/social/WhatsApp.svg"></a>&nbsp;&nbsp;
+<a href="mailto:alifurcoder@gmail.com"><img height="30" src="https://github.com/alifur-rahman/alifur-rahman/blob/main/img/social/Gmail.svg"></a>&nbsp;&nbsp;
 
 <br>
+
 
 
 
